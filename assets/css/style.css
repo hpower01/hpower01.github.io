@@ -1181,7 +1181,7 @@ input[type="tel"].input, input[type="email"].input { direction: ltr; text-align:
 /* ---------- עדכון גרסה אחרון: פאנל נפרד ומודגש ---------- */
 .lp-update-section { padding-block: clamp(36px, 5vw, 64px) 0; }
 .lp-update {
-  display: grid; grid-template-columns: minmax(200px, 240px) 1fr; gap: clamp(20px, 3vw, 36px); align-items: center;
+  display: grid; grid-template-columns: minmax(180px, 200px) 1fr; gap: clamp(20px, 2.4vw, 28px); align-items: center;
   padding: clamp(20px, 3vw, 30px); overflow: hidden;
   background:
     radial-gradient(80% 120% at 100% 0%, rgba(79, 140, 255, 0.2), transparent 60%),
@@ -1210,27 +1210,27 @@ input[type="tel"].input, input[type="email"].input { direction: ltr; text-align:
 .lp-update-main { position: relative; z-index: 2; }
 .lu-label { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; color: var(--text-muted); margin-bottom: 9px; }
 .lu-label-next { margin-top: 14px; }
-/* בועות קומפקטיות בשתי שורות בדיוק (כותרת + תיאור בשורה אחת), כך שכולן באותו גובה */
+/* בועות בשתי שורות בדיוק (כותרת + תיאור בשורה אחת), כך שכולן באותו גובה; שלוש בשורה */
 .lu-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 /* במסכים בינוניים שלוש עמודות צרות מדי לתיאור בשורה אחת: שתי עמודות (מתחת ל-640 עמודה אחת, בהמשך הקובץ) */
-@media (max-width: 900px) { .lu-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-/* מחשב נייד צר (עד ‎1280px): עמודת הכותרת צרה יותר, כדי שהתיאורים ייכנסו בשורה אחת */
-@media (min-width: 1101px) and (max-width: 1280px) { .lp-update { grid-template-columns: 180px 1fr; gap: 20px; } }
+@media (max-width: 1024px) { .lu-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* מחשב נייד (עד ‎1360px): אין מקום לשלוש בועות ליד עמודת הכותרת, אז הכותרת עוברת מעל הבועות */
+@media (min-width: 1101px) and (max-width: 1360px) { .lp-update { grid-template-columns: 1fr; } }
 .lu-list li {
-  display: flex; align-items: center; gap: 11px; padding: 9px 12px; border-radius: var(--radius-sm);
+  display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: var(--radius-sm);
   background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border);
   transition: border-color 0.3s, background 0.3s, transform 0.4s var(--ease);
 }
 .lu-list li:hover { border-color: var(--accent-line); background: var(--accent-soft); transform: translateY(-2px); }
 .lu-ico {
-  flex-shrink: 0; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center;
+  flex-shrink: 0; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
   color: var(--a2); background: var(--grad-soft); border: 1px solid var(--accent-line);
 }
-.lu-ico .icon { width: 17px; height: 17px; }
+.lu-ico .icon { width: 20px; height: 20px; }
 .lu-list li > div { min-width: 0; }
 .lu-list strong, .lu-list span:not(.lu-ico) { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.lu-list strong { font-size: 0.94rem; line-height: 1.45; color: var(--text); }
-.lu-list span:not(.lu-ico) { font-size: 0.8rem; line-height: 1.45; color: var(--text-muted); }
+.lu-list strong { font-size: 1.02rem; line-height: 1.45; color: var(--text); }
+.lu-list span:not(.lu-ico) { font-size: 0.82rem; line-height: 1.45; color: var(--text-muted); }
 .lp-card-badge { position: absolute; z-index: 2; inset-block-start: clamp(26px, 3vw, 32px); inset-inline-end: clamp(26px, 3vw, 32px); }
 .lp-specs { --g: 14px; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--g); max-width: 1040px; margin-inline: auto; }
 /* אריח מפרט קומפקטי: אייקון בצד, כותרת וערך אחד מתחת לשני */
@@ -1494,6 +1494,10 @@ input[type="tel"].input, input[type="email"].input { direction: ltr; text-align:
   .ph-head strong { font-size: 0.92rem; }
   .card-grid, .app-grid, .product-grid, .steps, .form-row { grid-template-columns: 1fr; }
   .lu-list { grid-template-columns: minmax(0, 1fr); }
+  .lu-list li { gap: 12px; padding: 11px 14px; }
+  .lu-ico { width: 38px; height: 38px; }
+  .lu-list strong { font-size: 0.97rem; }
+  .lu-list span:not(.lu-ico) { font-size: 0.82rem; }
   .trust-grid { grid-template-columns: 1fr; }
   .trust-item + .trust-item { border-inline-start: 0; border-top: 1px solid var(--border); }
   .trust-item { padding: 19px 6px; }

@@ -204,6 +204,12 @@
   <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></symbol>
   <symbol id="i-bug" viewBox="0 0 24 24"><rect x="8" y="6" width="8" height="14" rx="4"/><path d="M12 20v-9M3 13h5M16 13h5M4 7l4 2M20 7l-4 2M4 19l4-2M20 19l-4-2M9 3l1.5 3M15 3l-1.5 3"/></symbol>
+  <symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-parental" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="10" r="2.5"/><path d="M8.5 16.5a4 4 0 0 1 7 0"/></symbol>
+  <symbol id="i-sdcard" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V6l4-4h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2z"/><path d="M8 10V7M12 10V7M16 10V7"/></symbol>
+  <symbol id="i-phone-sync" viewBox="0 0 24 24"><path d="M17 8V4.5A2.5 2.5 0 0 0 14.5 2h-8A2.5 2.5 0 0 0 4 4.5v15A2.5 2.5 0 0 0 6.5 22H10M9.5 5.5h2"/><path d="M21 15.5a4.5 4.5 0 0 0-8-1.5M13 11.5V14h2.5M13 18.5a4.5 4.5 0 0 0 8 1.5M21 22.5V20h-2.5"/></symbol>
+  <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.98 3.59C2.6 9.42 2 14.46 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.41-1.41A2 2 0 0 1 9.83 16h4.34a2 2 0 0 1 1.41.59L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.55-.6-6.58-.69-7.26A4 4 0 0 0 17.32 5z"/></symbol>
 </svg>
   <a class="skip-link" href="#main">Skip to main content</a>
 
@@ -259,12 +265,20 @@
 
         <!-- Featured -->
         <article class="featured glow-border reveal" id="featured">
-          <div class="ai-pennant" role="img" aria-label="New: smart voice assistant powered by AI">
-            <div class="ai-pennant-body">
-              <span class="ai-pennant-icon" aria-hidden="true"><svg class="icon"><use href="#i-mic"/></svg></span>
-              <span class="ai-pennant-new">New</span>
-              <span class="ai-pennant-title">Smart voice<br>assistant</span>
-              <span class="ai-pennant-ai">powered by <b>AI</b></span>
+          <div class="ai-pennant" role="img" aria-label="New: AI-powered voice assistant">
+            <div class="ai-pennant-body ai-pennant-rotator">
+              <div class="ai-pennant-slide is-active" data-label="New: AI-powered voice assistant">
+                <span class="ai-pennant-icon" aria-hidden="true"><svg class="icon"><use href="#i-mic"/></svg></span>
+                <span class="ai-pennant-new">New</span>
+                <span class="ai-pennant-title">Voice assistant</span>
+                <span class="ai-pennant-ai">powered by <b>AI</b></span>
+              </div>
+              <div class="ai-pennant-slide is-translate" data-label="New: live translation powered by AI" data-theme="is-translate">
+                <span class="ai-pennant-icon" aria-hidden="true"><svg class="icon"><use href="#i-languages"/></svg></span>
+                <span class="ai-pennant-new">New</span>
+                <span class="ai-pennant-title">Live translation</span>
+                <span class="ai-pennant-ai">powered by <b>AI</b></span>
+              </div>
             </div>
           </div>
           <div class="featured-media">
@@ -300,8 +314,32 @@
             </div>
             <h2>HPower <span class="grad-text">Max</span><br>The most advanced kosher player</h2>
             <p>The only player on the market with 100% protection. An advanced, exclusive three-layer security mechanism with no way to break in or swap the version. Includes a smart, exclusive active video-blocking system that monitors and blocks video and video apps in real time, with support for recordings and external installs. Includes a range of exclusive features and developments.</p>
+            <div class="feature-ticker" role="region" aria-label="HPower Max features">
+              <ul class="ft-list">
+                <li class="ft-item is-active"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="ft-text"><b>Airtight security</b><span>Three layers of protection, with no way to break in or swap the version.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-video-off"/></svg></span><span class="ft-text"><b>Video blocking</b><span>Blocks video and video apps in real time, with support for recordings and installs.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg></span><span class="ft-text"><b>Smart gallery</b><span>Shows only your own recordings, with smart sorting, text extraction and advanced editing.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></span><span class="ft-text"><b>Smart voice assistant</b><span>An AI-powered voice assistant that performs a range of actions on the device by voice.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-bluetooth"/></svg></span><span class="ft-text"><b>Multi Cast</b><span>Audio to up to three Bluetooth devices at once, with sync and calibration.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-face"/></svg></span><span class="ft-text"><b>Face recognition</b><span>Unlock the device with a glance, quickly and securely.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg></span><span class="ft-text"><b>Kosher store</b><span>300 leading apps and games, with data backup and restore.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-radio"/></svg></span><span class="ft-text"><b>Kosher radio</b><span>Haredi stations only, with recording.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg></span><span class="ft-text"><b>AirPods support</b><span>Every AirPods feature: noise cancellation, head gestures, equalizer and more.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-transfer"/></svg></span><span class="ft-text"><b>Fast sharing</b><span>File sharing between HPower devices at up to 40MB per second.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-music"/></svg></span><span class="ft-text"><b>Song recognition</b><span>Identify songs by humming, whistling or playing, plus lyrics search.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-parental"/></svg></span><span class="ft-text"><b>Parental controls</b><span>Full control of screen time, usage limits and scheduled blocking.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-sdcard"/></svg></span><span class="ft-text"><b>Memory expansion</b><span>Expand app storage and install apps directly to the SD card.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone-sync"/></svg></span><span class="ft-text"><b>Phone sync</b><span>Calls, messages, contacts and files from your phone, right on the player.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-gamepad"/></svg></span><span class="ft-text"><b>Remote play</b><span>Play games between two HPower devices remotely.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-languages"/></svg></span><span class="ft-text"><b>Live translation</b><span>AI-powered real-time translation of apps into Hebrew.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-wrench"/></svg></span><span class="ft-text"><b>Advanced tools</b><span>Quick search, Bluetooth fixer, smart control, themes and more.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></span><span class="ft-text"><b>Customization</b><span>Choose the version's kashrut level manually, as needed.</span></span></li>
+              </ul>
+              <span class="ft-count ltr" aria-hidden="true"><b>01</b> / 18</span>
+              <span class="ft-progress" aria-hidden="true"><i></i></span>
+            </div>
             <div class="featured-buy">
-              <div class="product-price"><strong>499<small>₪</small></strong></div>
+              <div class="product-price featured-price"><s class="old-price">600<small>₪</small></s><strong>499<small>₪</small></strong><span class="price-only">only</span></div>
               <a class="btn btn-primary" href="./?product=HPower%20Max#contact"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg>Order</a>
               <a class="btn btn-ghost" href="hpower-max.html">Full details</a>
             </div>
@@ -539,7 +577,7 @@
               <tr><th scope="row">Quick camera button</th><td class="col-top yes"><svg class="icon" role="img" aria-label="Included"><use href="#i-check"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td></tr>
               <tr><th scope="row">OTG</th><td class="col-top yes"><svg class="icon" role="img" aria-label="Included"><use href="#i-check"/></svg></td><td class="yes"><svg class="icon" role="img" aria-label="Included"><use href="#i-check"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td></tr>
               <tr class="row-group"><th colspan="5" scope="colgroup">Features</th></tr>
-              <tr><th scope="row">Smart voice</th><td class="col-top yes"><svg class="icon" role="img" aria-label="Included"><use href="#i-check"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td></tr>
+              <tr><th scope="row">Voice assistant</th><td class="col-top yes"><svg class="icon" role="img" aria-label="Included"><use href="#i-check"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td></tr>
               <tr><th scope="row">Multi Cast</th><td class="col-top yes"><svg class="icon" role="img" aria-label="Included"><use href="#i-check"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td><td class="no"><svg class="icon" role="img" aria-label="Not included"><use href="#i-minus"/></svg></td></tr>
               <tr><th scope="row">Kosher store</th><td class="col-top yes"><svg class="icon" role="img" aria-label="Included"><use href="#i-check"/></svg></td><td class="yes"><svg class="icon" role="img" aria-label="Included"><use href="#i-check"/></svg></td><td class="yes"><svg class="icon" role="img" aria-label="Included"><use href="#i-check"/></svg></td><td class="yes"><svg class="icon" role="img" aria-label="Included"><use href="#i-check"/></svg></td></tr>
               <tr><th scope="row">Apps & games</th><td class="col-top">300</td><td>150</td><td>170</td><td>150</td></tr>

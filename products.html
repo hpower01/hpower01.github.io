@@ -204,6 +204,12 @@
   <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></symbol>
   <symbol id="i-bug" viewBox="0 0 24 24"><rect x="8" y="6" width="8" height="14" rx="4"/><path d="M12 20v-9M3 13h5M16 13h5M4 7l4 2M20 7l-4 2M4 19l4-2M20 19l-4-2M9 3l1.5 3M15 3l-1.5 3"/></symbol>
+  <symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-parental" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="10" r="2.5"/><path d="M8.5 16.5a4 4 0 0 1 7 0"/></symbol>
+  <symbol id="i-sdcard" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V6l4-4h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2z"/><path d="M8 10V7M12 10V7M16 10V7"/></symbol>
+  <symbol id="i-phone-sync" viewBox="0 0 24 24"><path d="M17 8V4.5A2.5 2.5 0 0 0 14.5 2h-8A2.5 2.5 0 0 0 4 4.5v15A2.5 2.5 0 0 0 6.5 22H10M9.5 5.5h2"/><path d="M21 15.5a4.5 4.5 0 0 0-8-1.5M13 11.5V14h2.5M13 18.5a4.5 4.5 0 0 0 8 1.5M21 22.5V20h-2.5"/></symbol>
+  <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.98 3.59C2.6 9.42 2 14.46 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.41-1.41A2 2 0 0 1 9.83 16h4.34a2 2 0 0 1 1.41.59L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.55-.6-6.58-.69-7.26A4 4 0 0 0 17.32 5z"/></symbol>
 </svg>
   <a class="skip-link" href="#main">דלג לתוכן הראשי</a>
 
@@ -259,12 +265,20 @@
 
         <!-- Featured -->
         <article class="featured glow-border reveal" id="featured">
-          <div class="ai-pennant" role="img" aria-label="חדש: עוזר קולי חכם מבוסס AI">
-            <div class="ai-pennant-body">
-              <span class="ai-pennant-icon" aria-hidden="true"><svg class="icon"><use href="#i-mic"/></svg></span>
-              <span class="ai-pennant-new">חדש</span>
-              <span class="ai-pennant-title">עוזר קולי<br>חכם</span>
-              <span class="ai-pennant-ai">מבוסס <b>AI</b></span>
+          <div class="ai-pennant" role="img" aria-label="חדש: עוזר קולי מבוסס AI">
+            <div class="ai-pennant-body ai-pennant-rotator">
+              <div class="ai-pennant-slide is-active" data-label="חדש: עוזר קולי מבוסס AI">
+                <span class="ai-pennant-icon" aria-hidden="true"><svg class="icon"><use href="#i-mic"/></svg></span>
+                <span class="ai-pennant-new">חדש</span>
+                <span class="ai-pennant-title">עוזר קולי</span>
+                <span class="ai-pennant-ai">מבוסס <b>AI</b></span>
+              </div>
+              <div class="ai-pennant-slide is-translate" data-label="חדש: תרגום חי מבוסס AI" data-theme="is-translate">
+                <span class="ai-pennant-icon" aria-hidden="true"><svg class="icon"><use href="#i-languages"/></svg></span>
+                <span class="ai-pennant-new">חדש</span>
+                <span class="ai-pennant-title">תרגום חי</span>
+                <span class="ai-pennant-ai">מבוסס <b>AI</b></span>
+              </div>
             </div>
           </div>
           <div class="featured-media">
@@ -300,8 +314,32 @@
             </div>
             <h2>HPower <span class="grad-text">Max</span><br>הנגן הכשר המתקדם ביותר</h2>
             <p>הנגן היחיד בשוק עם מאה אחוז הגנה. מנגנון אבטחה מתקדם ובלעדי בעל שלוש שכבות הגנה, ללא אפשרות פריצה או החלפת גרסה כלל. כולל מערכת חסימת וידאו אקטיבית חכמה ובלעדית שמנטרת וחוסמת וידאו ואפליקציות וידאו בזמן אמת, עם תמיכה בהסרטות והתקנות חיצוניות. כולל מגוון תכונות ופיתוחים בלעדיים.</p>
+            <div class="feature-ticker" role="region" aria-label="תכונות HPower Max">
+              <ul class="ft-list">
+                <li class="ft-item is-active"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="ft-text"><b>אבטחה הרמטית</b><span>שלוש שכבות הגנה, ללא אפשרות פריצה או החלפת גרסה.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-video-off"/></svg></span><span class="ft-text"><b>חסימת וידאו</b><span>חוסמת וידאו ואפליקציות וידאו בזמן אמת, עם תמיכה בהסרטות והתקנות.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg></span><span class="ft-text"><b>גלריה חכמה</b><span>מציגה רק הסרטות, עם סיווג חכם, חילוץ טקסט ועריכה מתקדמת.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></span><span class="ft-text"><b>עוזר קולי חכם</b><span>עוזר קולי מבוסס AI שמבצע מגוון פעולות במכשיר בפקודה קולית.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-bluetooth"/></svg></span><span class="ft-text"><b>Multi Cast</b><span>שמע לעד שלושה מכשירי בלוטוס בו זמנית, עם סנכרון וכיול.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-face"/></svg></span><span class="ft-text"><b>זיהוי פנים</b><span>פתיחת נעילת המכשיר במבט, במהירות ובצורה מאובטחת.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg></span><span class="ft-text"><b>חנות כשרה</b><span>300 אפליקציות ומשחקים מובילים, כולל גיבוי ושחזור נתונים.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-radio"/></svg></span><span class="ft-text"><b>רדיו כשר</b><span>תחנות השידור החרדיות בלבד, עם אפשרות הקלטה.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg></span><span class="ft-text"><b>תמיכה באיירפודס</b><span>כל תכונות האיירפודס: סינון רעשים, מחוות ראש, אקולייזר ועוד.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-transfer"/></svg></span><span class="ft-text"><b>שיתוף מהיר</b><span>שיתוף קבצים בין מכשירי HPower במהירות של עד 40MB לשנייה.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-music"/></svg></span><span class="ft-text"><b>זיהוי שירים</b><span>זיהוי שירים בזמזום, שריקה או נגינה, כולל חיפוש מילים.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-parental"/></svg></span><span class="ft-text"><b>בקרת הורים</b><span>שליטה מלאה בזמן מסך, מגבלות שימוש וחסימה מתוזמנת.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-sdcard"/></svg></span><span class="ft-text"><b>הרחבת זיכרון</b><span>הרחבת נפח האפליקציות והתקנתן ישירות על כרטיס SD.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone-sync"/></svg></span><span class="ft-text"><b>סנכרון טלפון</b><span>שיחות, הודעות, אנשי קשר וקבצים מהטלפון, ישירות בנגן.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-gamepad"/></svg></span><span class="ft-text"><b>משחק מרוחק</b><span>משחקים בין שני מכשירי HPower מרחוק.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-languages"/></svg></span><span class="ft-text"><b>תרגום חי</b><span>תרגום אפליקציות לעברית בזמן אמת, מבוסס AI.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-wrench"/></svg></span><span class="ft-text"><b>כלים מתקדמים</b><span>חיפוש מהיר, מתקן בלוטוס, שליטה חכמה, ערכות נושא ועוד.</span></span></li>
+                <li class="ft-item"><span class="ft-icon"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></span><span class="ft-text"><b>התאמה אישית</b><span>בחירה ידנית של רמת הכשרות של הגרסה, לפי הצורך.</span></span></li>
+              </ul>
+              <span class="ft-count ltr" aria-hidden="true"><b>01</b> / 18</span>
+              <span class="ft-progress" aria-hidden="true"><i></i></span>
+            </div>
             <div class="featured-buy">
-              <div class="product-price"><strong>499<small>₪</small></strong></div>
+              <div class="product-price featured-price"><s class="old-price">600<small>₪</small></s><strong>499<small>₪</small></strong><span class="price-only">בלבד</span></div>
               <a class="btn btn-primary" href="./?product=HPower%20Max#contact"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg>להזמנה</a>
               <a class="btn btn-ghost" href="hpower-max.html">לפירוט המלא</a>
             </div>

@@ -341,6 +341,85 @@
     resizeTimer = setTimeout(function () { root.classList.remove("is-resizing"); }, 200);
   }, { passive: true });
 
+  /* ---------- בועת המקס בדף המוצרים: דגלון ותכונות שמתחלפים כל כמה שניות ---------- */
+  // מחליף בין פריטים שיושבים זה על זה: הפעיל מקבל is-active, היוצא is-leaving עד סוף האנימציה
+  var rotate = function (items, ms, opts) {
+    if (items.length < 2) return;
+    opts = opts || {};
+    var index = 0;
+    var timer;
+    var go = function (next) {
+      var prev = items[index];
+      index = next;
+      prev.classList.remove("is-active");
+      prev.classList.add("is-leaving");
+      setTimeout(function () { prev.classList.remove("is-leaving"); }, 900);
+      items[index].classList.add("is-active");
+      if (opts.onChange) opts.onChange(index);
+    };
+    var schedule = function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        // לא מחליפים כשהלשונית מוסתרת או כשהמשתמש עוצר על החלונית
+        if (!doc.hidden && !(opts.isPaused && opts.isPaused())) go((index + 1) % items.length);
+        schedule();
+      }, ms);
+    };
+    if (opts.onChange) opts.onChange(0);
+    schedule();
+    return { restart: schedule };
+  };
+
+  var pennantRotator = doc.querySelector(".ai-pennant-rotator");
+  if (pennantRotator) {
+    var pennant = pennantRotator.closest(".ai-pennant");
+    var slides = pennantRotator.querySelectorAll(".ai-pennant-slide");
+    // כל באנר בתורו: גם התווית לקוראי מסך מתחלפת לבאנר שמוצג
+    rotate(slides, 5000, {
+      onChange: function (i) {
+        var label = slides[i].getAttribute("data-label");
+        if (pennant && label) pennant.setAttribute("aria-label", label);
+        // ההילה סביב הדגלון מקבלת את צבע הבאנר שמוצג
+        if (pennant) pennant.classList.toggle("is-translate", slides[i].getAttribute("data-theme") === "is-translate");
+      }
+    });
+  }
+
+  var ticker = doc.querySelector(".feature-ticker");
+  if (ticker) {
+    var TICK_MS = 4000;
+    var tickerCount = ticker.querySelector(".ft-count b");
+    var tickerBar = ticker.querySelector(".ft-progress i");
+    var paused = false;
+    ticker.style.setProperty("--ft-ms", TICK_MS + "ms");
+    var setPaused = function (value) {
+      paused = value;
+      ticker.classList.toggle("is-paused", value);
+    };
+    var tickerRotation = rotate(ticker.querySelectorAll(".ft-item"), TICK_MS, {
+      isPaused: function () { return paused; },
+      onChange: function (i) {
+        if (tickerCount) tickerCount.textContent = (i < 9 ? "0" : "") + (i + 1);
+        // מתחילים את פס ההתקדמות מחדש בכל החלפה
+        ticker.classList.remove("is-running");
+        if (tickerBar) void tickerBar.offsetWidth;
+        ticker.classList.add("is-running");
+      }
+    });
+    // ריחוף או פוקוס עוצרים את ההחלפה, ויציאה ממשיכה עם זמן מלא לתכונה הנוכחית
+    var resume = function () {
+      setPaused(false);
+      ticker.classList.remove("is-running");
+      void ticker.offsetWidth;
+      ticker.classList.add("is-running");
+      if (tickerRotation) tickerRotation.restart();
+    };
+    ticker.addEventListener("mouseenter", function () { setPaused(true); });
+    ticker.addEventListener("mouseleave", resume);
+    ticker.addEventListener("focusin", function () { setPaused(true); });
+    ticker.addEventListener("focusout", resume);
+  }
+
   /* ---------- הירו: מחשב עם קוד וטלפון עם חסימות מתחלפים כל כמה שניות ---------- */
   var heroVisual = doc.querySelector(".hero-visual");
   var scenes = heroVisual ? heroVisual.querySelectorAll(".hero-scene") : [];

@@ -1267,6 +1267,8 @@ input[type="tel"].input, input[type="email"].input { direction: ltr; text-align:
   background: var(--surface-2); border: 1px solid var(--border);
 }
 .lp-quick .icon { width: 15px; height: 15px; color: var(--a2); }
+/* אותן בועות "ללא אינטרנט / ללא וידאו" גם בבועות המקס בדף הבית ובדף המוצרים */
+.bubble-quick { margin-bottom: 20px; }
 .lp-buy { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding-top: 26px; border-top: 1px solid var(--border); }
 .lp-price strong { font-size: 2.6rem; }
 .lp-price .old-price { font-size: 1.5rem; }
